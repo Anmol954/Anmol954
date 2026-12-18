@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 66" width="100%" height="66">
+  <defs>
+    <linearGradient id="mqBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070714"/>
+      <stop offset="50%" stop-color="#15081F"/>
+      <stop offset="100%" stop-color="#070B1E"/>
+    </linearGradient>
+    <linearGradient id="mqBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="edgeFadeL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070714" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#070714" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edgeFadeR" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B1E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#070B1E" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="mqClip">
+      <rect x="2" y="2" width="996" height="62" rx="12"/>
+    </clipPath>
+    <style>
+      .scroll-left { animation: scrollL 18s linear infinite; }
+      .scroll-right { animation: scrollR 22s linear infinite; }
+      @keyframes scrollL {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-1100px); }
+      }
+      @keyframes scrollR {
+        from { transform: translateX(-1100px); }
+        to { transform: translateX(0px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#mqClip)">
+    <rect width="1000" height="66" fill="url(#mqBg)"/>
+
+    <!-- Top Scrolling Ribbon (Left) -->
+    <g class="scroll-left" font-family="'Fira Code','Consolas',monospace" font-size="13.5" font-weight="700" letter-spacing="2">
+      <text x="0" y="28" fill="#FFFFFF">
+        <tspan fill="#FF1E42">◆</tspan> PYTHON  <tspan fill="#00E5FF">◆</tspan> TYPESCRIPT  <tspan fill="#FF1E42">◆</tspan> FASTAPI  <tspan fill="#00E5FF">◆</tspan> NEXT.JS  <tspan fill="#FF1E42">◆</tspan> OLLAMA  <tspan fill="#00E5FF">◆</tspan> LANGGRAPH  <tspan fill="#FF1E42">◆</tspan> RAG PIPELINES  <tspan fill="#00E5FF">◆</tspan> POSTGRESQL  <tspan fill="#FF1E42">◆</tspan> DOCKER  <tspan fill="#00E5FF">◆</tspan> POWER BI  
+      </text>
+      <text x="1100" y="28" fill="#FFFFFF">
+        <tspan fill="#FF1E42">◆</tspan> PYTHON  <tspan fill="#00E5FF">◆</tspan> TYPESCRIPT  <tspan fill="#FF1E42">◆</tspan> FASTAPI  <tspan fill="#00E5FF">◆</tspan> NEXT.JS  <tspan fill="#FF1E42">◆</tspan> OLLAMA  <tspan fill="#00E5FF">◆</tspan> LANGGRAPH  <tspan fill="#FF1E42">◆</tspan> RAG PIPELINES  <tspan fill="#00E5FF">◆</tspan> POSTGRESQL  <tspan fill="#FF1E42">◆</tspan> DOCKER  <tspan fill="#00E5FF">◆</tspan> POWER BI  
+      </text>
+    </g>
+
+    <!-- Thin center divider -->
+    <line x1="0" y1="36" x2="1000" y2="36" stroke="#2D1E45" stroke-width="1"/>
+
+    <!-- Bottom Scrolling Ribbon (Right) -->
+    <g class="scroll-right" font-family="'Fira Code','Consolas',monospace" font-size="11" font-weight="600" letter-spacing="2.4">
+      <text x="0" y="54" fill="#00E5FF">
+        AI/ML ENGINEER  //  FULL-STACK AI  //  DATA &amp; SYSTEMS  //  31 PUBLIC REPOS  //  10 STARS  //  EARTH-616  //  OPEN TO WORK  //  
+      </text>
+      <text x="1100" y="54" fill="#00E5FF">
+        AI/ML ENGINEER  //  FULL-STACK AI  //  DATA &amp; SYSTEMS  //  31 PUBLIC REPOS  //  10 STARS  //  EARTH-616  //  OPEN TO WORK  //  
+      </text>
+    </g>
+
+    <!-- Smooth Edge Vignettes -->
+    <rect x="0" y="0" width="80" height="66" fill="url(#edgeFadeL)"/>
+    <rect x="920" y="0" width="80" height="66" fill="url(#edgeFadeR)"/>
+  </g>
+
+  <rect x="2" y="2" width="996" height="62" rx="12" fill="none" stroke="url(#mqBorder)" stroke-width="1.4"/>
+</svg>

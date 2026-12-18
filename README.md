@@ -10,6 +10,11 @@
 
 <br>
 
+<!-- Infinite Scrolling Dual-Row Marquee Ribbon -->
+<img src="./assets/marquee.svg" width="100%" alt="Scrolling Tech & Role Ticker"/>
+
+<br>
+
 <!-- Navigation Links -->
 <p align="center">
   <a href="#about"><code>🕷️ Identity</code></a> &nbsp;✦&nbsp;
@@ -144,6 +149,10 @@
 <p align="center">
   <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20Top-BD93F9?style=for-the-badge&logo=arrowup&logoColor=white" alt="Back to Top"/></a>
 </p>
+
+<br>
+
+<img src="./assets/marquee.svg" width="100%" alt="Scrolling Tech & Role Ticker"/>
 
 <br>
 
