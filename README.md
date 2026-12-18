@@ -12,11 +12,11 @@
 
 <!-- Navigation Links -->
 <p align="center">
-  <a href="#about"><code>🕷️ About</code></a> &nbsp;✦&nbsp;
-  <a href="#tech-stack"><code>🕸️ Tech Stack</code></a> &nbsp;✦&nbsp;
+  <a href="#about"><code>🕷️ Identity</code></a> &nbsp;✦&nbsp;
+  <a href="#live-telemetry"><code>📊 Live Stats</code></a> &nbsp;✦&nbsp;
+  <a href="#activity-pulse"><code>📈 Activity</code></a> &nbsp;✦&nbsp;
+  <a href="#tech-stack"><code>🕸️ Arsenal</code></a> &nbsp;✦&nbsp;
   <a href="#featured-projects"><code>🚀 Missions</code></a> &nbsp;✦&nbsp;
-  <a href="#github-analytics"><code>📊 Stats</code></a> &nbsp;✦&nbsp;
-  <a href="#currently-exploring"><code>⚡ Focus</code></a> &nbsp;✦&nbsp;
   <a href="#connect"><code>🌐 Connect</code></a>
 </p>
 
@@ -41,66 +41,36 @@
 <img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ TECH STACK — WEB-GRID ARSENAL                                      -->
+<!-- ◈ LIVE AUTO-UPDATING SPIDER-HUD TELEMETRY & LANGUAGE RADAR           -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
-<a name="tech-stack"></a>
+<a name="live-telemetry"></a>
 
 <div align="center">
 
-## 🕸️ `02 //` Tech Arsenal
+## 📊 `02 //` Live GitHub Telemetry
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Anmol Madhav Spider-Man Tech Stack"/>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
-
-<!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ FEATURED PROJECTS — MISSION LOG                                    -->
-<!-- ════════════════════════════════════════════════════════════════════ -->
-
-<a name="featured-projects"></a>
-
-<div align="center">
-
-## 🚀 `03 //` Featured Missions
-
-<img src="./assets/projects.svg" width="100%" alt="Anmol Madhav Featured Projects"/>
+<img src="./assets/stats-dashboard.svg" width="100%" alt="Spider-HUD Live GitHub Telemetry Dashboard"/>
 
 <br>
 
-<sub>👉 Explore all repositories at <a href="https://github.com/Anmol954"><b>github.com/Anmol954</b></a></sub>
+<sub>⚡ Auto-updated every 6 hours via GitHub Actions (<code>.github/workflows/update-stats.yml</code>) directly from your live GitHub profile.</sub>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ GITHUB ANALYTICS & TROPHIES                                        -->
+<!-- ◈ SPIDER-SENSE ACTIVITY PULSE GRAPH                                  -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
-<a name="github-analytics"></a>
+<a name="activity-pulse"></a>
 
 <div align="center">
 
-## 📊 `04 //` GitHub Telemetry &amp; Stats
+## 📈 `03 //` Activity Pulse &amp; Contribution Graph
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Anmol954&show_icons=true&theme=dracula&hide_border=true&bg_color=282A36&title_color=BD93F9&icon_color=FF79C6&text_color=FFFFFF" alt="GitHub Stats"/>
-&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anmol954&layout=compact&theme=dracula&hide_border=true&bg_color=282A36&title_color=BD93F9&text_color=FFFFFF" alt="Top Languages"/>
-
-<br><br>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Anmol954&theme=dracula&hide_border=true&background=282A36&stroke=BD93F9&ring=FF79C6&fire=BD93F9&currStreakLabel=BD93F9" alt="GitHub Streak"/>
-&nbsp;
-<img height="170" src="https://github-readme-activity-graph.vercel.app/graph?username=Anmol954&theme=react-dark&hide_border=true&bg_color=282A36&color=BD93F9&line=FF79C6&point=BD93F9&area=true&area_color=44475A" alt="Activity Graph"/>
-
-<br><br>
-
-### 🏆 Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=Anmol954&theme=dracula&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
+<img src="./assets/activity-graph.svg" width="100%" alt="Spider-Sense Repository Activity Pulse Graph"/>
 
 <br><br>
 
@@ -117,43 +87,36 @@
 <img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ CURRENTLY EXPLORING & FUN FACTS                                    -->
+<!-- ◈ TECH STACK — WEB-GRID ARSENAL                                      -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
-<a name="currently-exploring"></a>
+<a name="tech-stack"></a>
 
 <div align="center">
 
-## ⚡ `05 //` Spider-Sense &amp; Fun Facts
+## 🕸️ `04 //` Tech Arsenal
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧪 Active Focus</h3>
-      <ul>
-        <li>Local-first AI workflows with <b>Ollama</b> (<code>nomic-embed-text</code>, Gemma)</li>
-        <li>Model Context Protocol (<b>MCP</b>) integrations &amp; agentic tooling</li>
-        <li>Production <b>RAG</b> pipelines, vector search (<code>pgvector</code>) &amp; LangGraph</li>
-        <li>Automated API &amp; E2E testing with <b>pytest</b> and <b>Selenium</b></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🕷️ Fun Facts</h3>
-      <ul>
-        <li>☕ Turn caffeine into clean Python, TypeScript, and C++</li>
-        <li>📊 Obsessed with uncovering patterns in messy datasets</li>
-        <li>🕷️ Huge Spider-Man fan — <i>With great code comes great responsibility</i></li>
-        <li>📚 Currently reading <i>Designing Data-Intensive Applications</i></li>
-      </ul>
-    </td>
-  </tr>
-</table>
+<img src="./assets/tech-stack.svg" width="100%" alt="Anmol Madhav Spider-Man Tech Stack"/>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
+
+<!-- ════════════════════════════════════════════════════════════════════ -->
+<!-- ◈ FEATURED REPOSITORIES — AUTO-UPDATED FROM LIVE GITHUB API          -->
+<!-- ════════════════════════════════════════════════════════════════════ -->
+
+<a name="featured-projects"></a>
+
+<div align="center">
+
+## 🚀 `05 //` Featured Repositories (Live)
+
+<img src="./assets/projects.svg" width="100%" alt="Anmol Madhav Live GitHub Repositories"/>
 
 <br>
 
-### 💡 Quote of the Moment
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula&border=true&bg_color=282A36&quote_color=FFFFFF&accent_color=BD93F9" alt="Quote of the Moment"/>
+<sub>👉 Browse all <b>31</b> public repositories at <a href="https://github.com/Anmol954"><b>github.com/Anmol954</b></a></sub>
 
 </div>
 
@@ -189,14 +152,15 @@
 </div>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- 🔧 SETUP NOTES                                                       -->
+<!-- 🔧 AUTOMATION & SETUP NOTES                                          -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <details>
-  <summary><sub>🔧 <b>Setup Notes — Fast Loading SVG Architecture</b></sub></summary>
+  <summary><sub>🔧 <b>Automation Setup — Auto-Updating Live Stats</b></sub></summary>
   <br>
   <ul>
-    <li><b>Zero GIFs:</b> Every banner, divider, HUD card, tech grid, project panel, and skyline footer is a lightweight local SVG stored in <code>./assets/</code> so the page loads instantaneously.</li>
-    <li><b>Contribution Snake:</b> Add a <code>.github/workflows/snake.yml</code> workflow using <a href="https://github.com/Platane/snk">Platane/snk</a> outputting <code>github-snake.svg</code> and <code>github-snake-dark.svg</code> to the <code>output</code> branch.</li>
+    <li><b>Auto-Sync Stats Workflow:</b> <code>.github/workflows/update-stats.yml</code> runs <code>scripts/generate_stats.py</code> every 6 hours (and on manual trigger) to fetch live repo counts, stars, followers, top languages, monthly repo push activity, and top repositories straight from the GitHub API and commit updated SVGs to <code>assets/</code>.</li>
+    <li><b>One-time check:</b> On GitHub, go to <b>Settings → Actions → General → Workflow permissions</b> and ensure <b>Read and write permissions</b> is enabled so the workflow can commit updated SVGs automatically.</li>
+    <li><b>Zero GIFs:</b> Every visual asset is a lightweight local SVG — instant load, crisp on desktop &amp; mobile.</li>
   </ul>
 </details>

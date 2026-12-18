@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" width="100%" height="272">
+  <defs>
+    <linearGradient id="agBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070714"/>
+      <stop offset="50%" stop-color="#14081E"/>
+      <stop offset="100%" stop-color="#070B1E"/>
+    </linearGradient>
+    <linearGradient id="agArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#8A2BE2" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="agLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <filter id="agGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="agClip"><rect x="2" y="2" width="996" height="268" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#agClip)">
+    <rect width="1000" height="272" fill="url(#agBg)"/>
+    <rect x="0" y="0" width="1000" height="38" fill="#060612" opacity="0.95"/>
+    <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#agLine)" stroke-width="1.3"/>
+    <text x="24" y="24" font-family="'Fira Code',monospace" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.5">SPIDER-SENSE // REPOSITORY ACTIVITY PULSE (2026)</text>
+    <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#FF4D6D" text-anchor="end">REPOS PUSHED PER MONTH · PEAK 6 (JUN)</text>
+
+    <!-- Grid Lines (max=6, bottom=224, top=90, h=134) -->
+    <line x1="68" y1="224" x2="956" y2="224" stroke="#2A244A" stroke-width="0.9" stroke-dasharray="3,4"/>
+    <text x="56" y="228" font-family="'Fira Code',monospace" font-size="10" fill="#7D8AB8" text-anchor="end">0</text>
+    <line x1="68" y1="179.3" x2="956" y2="179.3" stroke="#2A244A" stroke-width="0.9" stroke-dasharray="3,4"/>
+    <text x="56" y="183.3" font-family="'Fira Code',monospace" font-size="10" fill="#7D8AB8" text-anchor="end">2</text>
+    <line x1="68" y1="134.7" x2="956" y2="134.7" stroke="#2A244A" stroke-width="0.9" stroke-dasharray="3,4"/>
+    <text x="56" y="138.7" font-family="'Fira Code',monospace" font-size="10" fill="#7D8AB8" text-anchor="end">4</text>
+    <line x1="68" y1="90" x2="956" y2="90" stroke="#2A244A" stroke-width="0.9" stroke-dasharray="3,4"/>
+    <text x="56" y="94" font-family="'Fira Code',monospace" font-size="10" fill="#7D8AB8" text-anchor="end">6</text>
+
+    <!-- Area & Glowing Pulse Line: [0,0,1,4,1,6,1,0,0,0,0,2] -->
+    <path d="M 68,224 L 148.7,224 L 229.5,201.7 L 310.2,134.7 L 390.9,201.7 L 471.6,90 L 552.4,201.7 L 633.1,224 L 713.8,224 L 794.5,224 L 875.3,224 L 956,179.3 L 956,224 L 68,224 Z" fill="url(#agArea)"/>
+    <path d="M 68,224 L 148.7,224 L 229.5,201.7 L 310.2,134.7 L 390.9,201.7 L 471.6,90 L 552.4,201.7 L 633.1,224 L 713.8,224 L 794.5,224 L 875.3,224 L 956,179.3" fill="none" stroke="url(#agLine)" stroke-width="2.8" filter="url(#agGlow)"/>
+
+    <!-- Nodes & Live Counts -->
+    <circle cx="68" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="148.7" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="229.5" cy="201.7" r="4.5" fill="#070714" stroke="#00E5FF" stroke-width="2.2"/>
+    <text x="229.5" y="190" font-family="'Fira Code',monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <circle cx="310.2" cy="134.7" r="5" fill="#070714" stroke="#00E5FF" stroke-width="2.4"/>
+    <text x="310.2" y="122" font-family="'Fira Code',monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <circle cx="390.9" cy="201.7" r="4.5" fill="#070714" stroke="#00E5FF" stroke-width="2.2"/>
+    <text x="390.9" y="190" font-family="'Fira Code',monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <circle cx="471.6" cy="90" r="6" fill="#070714" stroke="#FF1E42" stroke-width="2.8" filter="url(#agGlow)"/>
+    <text x="471.6" y="76" font-family="'Fira Code',monospace" font-size="11" font-weight="800" fill="#FF4D6D" text-anchor="middle">6</text>
+    <circle cx="552.4" cy="201.7" r="4.5" fill="#070714" stroke="#00E5FF" stroke-width="2.2"/>
+    <text x="552.4" y="190" font-family="'Fira Code',monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <circle cx="633.1" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="713.8" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="794.5" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="875.3" cy="224" r="4" fill="#070714" stroke="#00E5FF" stroke-width="2"/>
+    <circle cx="956" cy="179.3" r="5" fill="#070714" stroke="#00E5FF" stroke-width="2.4"/>
+    <text x="956" y="167" font-family="'Fira Code',monospace" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+
+    <!-- X Labels -->
+    <text x="68" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Jan</text>
+    <text x="148.7" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Feb</text>
+    <text x="229.5" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Mar</text>
+    <text x="310.2" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Apr</text>
+    <text x="390.9" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">May</text>
+    <text x="471.6" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#FF4D6D" font-weight="700" text-anchor="middle">Jun</text>
+    <text x="552.4" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Jul</text>
+    <text x="633.1" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Aug</text>
+    <text x="713.8" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Sep</text>
+    <text x="794.5" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Oct</text>
+    <text x="875.3" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#9AA8D6" text-anchor="middle">Nov</text>
+    <text x="956" y="246" font-family="'Fira Code',monospace" font-size="10.5" fill="#00E5FF" font-weight="700" text-anchor="middle">Dec</text>
+  </g>
+  <rect x="2" y="2" width="996" height="268" rx="16" fill="none" stroke="url(#agLine)" stroke-width="1.6"/>
+</svg>

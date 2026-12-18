@@ -1,142 +1,113 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" width="100%" height="510">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 508" width="100%" height="508">
   <defs>
-    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="pgBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060612"/>
       <stop offset="50%" stop-color="#13081C"/>
       <stop offset="100%" stop-color="#06091A"/>
     </linearGradient>
-    <linearGradient id="panelSurf" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#141029" stop-opacity="0.96"/>
-      <stop offset="100%" stop-color="#0A0918" stop-opacity="0.98"/>
-    </linearGradient>
-    <pattern id="pDots" width="18" height="18" patternUnits="userSpaceOnUse">
+    <pattern id="pgDots" width="18" height="18" patternUnits="userSpaceOnUse">
       <circle cx="9" cy="9" r="0.8" fill="#00E5FF" fill-opacity="0.1"/>
     </pattern>
-    <clipPath id="pClip">
-      <rect x="2" y="2" width="996" height="506" rx="16"/>
-    </clipPath>
+    <clipPath id="pgClip"><rect x="2" y="2" width="996" height="504" rx="16"/></clipPath>
   </defs>
+  <g clip-path="url(#pgClip)">
+    <rect width="1000" height="508" fill="url(#pgBg)"/>
+    <rect width="1000" height="508" fill="url(#pgDots)"/>
 
-  <g clip-path="url(#pClip)">
-    <rect width="1000" height="510" fill="url(#pBg)"/>
-    <rect width="1000" height="510" fill="url(#pDots)"/>
-
-    <!-- Row 1 Left: SANDWICH -->
+    <!-- Row 1 Left: Mentor-OS -->
     <g transform="translate(24, 22)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#FF1E42"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">SANDWICH</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FF4D6D" text-anchor="end">FULL-STACK</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Accounting &amp; financial workflow platform built with FastAPI &amp; Next.js.</text>
-      <rect x="24" y="72" width="66" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="57" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">FastAPI</text>
-      <rect x="98" y="72" width="66" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="131" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Next.js</text>
-      <rect x="172" y="72" width="84" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="214" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">PostgreSQL</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#FF1E42"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Mentor-OS</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#FF4D6D" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">RAG-powered university policy &amp; mentorship assistant repository.</text>
+      <rect x="22" y="69" width="82" height="21" rx="5" fill="#1A1230" stroke="#FF1E42" stroke-width="0.9"/>
+      <text x="63" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#FF4D6D" text-anchor="middle">HTML</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-07-02</text>
     </g>
 
-    <!-- Row 1 Right: MentorOS & UniHelp -->
+    <!-- Row 1 Right: Cosmetic_website -->
     <g transform="translate(512, 22)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#00E5FF"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">MentorOS &amp; UniHelp</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#00E5FF" text-anchor="end">RAG / AI</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">University policy &amp; mentorship chatbots using local LLMs &amp; embeddings.</text>
-      <rect x="24" y="72" width="48" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="48" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">RAG</text>
-      <rect x="80" y="72" width="62" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="111" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Ollama</text>
-      <rect x="150" y="72" width="62" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="181" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Python</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#00E5FF"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Cosmetic_website</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#00E5FF" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">TypeScript e-commerce beauty storefront built &amp; maintained on GitHub.</text>
+      <rect x="22" y="69" width="96" height="21" rx="5" fill="#1A1230" stroke="#00E5FF" stroke-width="0.9"/>
+      <text x="70" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#00E5FF" text-anchor="middle">TypeScript</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-06-29</text>
     </g>
 
-    <!-- Row 2 Left: AutoStream Agent -->
+    <!-- Row 2 Left: AI_Wealth_Management -->
     <g transform="translate(24, 142)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#00E5FF"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">AutoStream Agent</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#00E5FF" text-anchor="end">AGENTIC AI</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Social-to-Lead autonomous agent workflow orchestrated with LangGraph.</text>
-      <rect x="24" y="72" width="80" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="64" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">LangGraph</text>
-      <rect x="112" y="72" width="76" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="150" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Streamlit</text>
-      <rect x="196" y="72" width="66" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="229" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Agents</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#00E5FF"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">AI_Wealth_Management</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#00E5FF" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">Python-based AI wealth management and financial analytics project.</text>
+      <rect x="22" y="69" width="84" height="21" rx="5" fill="#1A1230" stroke="#00E5FF" stroke-width="0.9"/>
+      <text x="64" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#00E5FF" text-anchor="middle">Python</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-06-05</text>
     </g>
 
-    <!-- Row 2 Right: Developer Portfolio -->
+    <!-- Row 2 Right: automation-qa-assessment -->
     <g transform="translate(512, 142)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#FF1E42"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">Developer Portfolio</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FF4D6D" text-anchor="end">SPIDER-VERSE UI</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Animated personal portfolio built with React, Tailwind CSS &amp; Vercel.</text>
-      <rect x="24" y="72" width="58" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="53" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">React</text>
-      <rect x="90" y="72" width="72" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="126" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Tailwind</text>
-      <rect x="170" y="72" width="60" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="200" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Vercel</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#FF1E42"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">automation-qa-assessment</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#FF4D6D" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">Automation &amp; QA Developer Assessment — n8n workflows &amp; QA report.</text>
+      <rect x="22" y="69" width="96" height="21" rx="5" fill="#1A1230" stroke="#FF1E42" stroke-width="0.9"/>
+      <text x="70" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#FF4D6D" text-anchor="middle">JavaScript</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-06-01</text>
     </g>
 
-    <!-- Row 3 Left: AirNote -->
+    <!-- Row 3 Left: Store-Intelligence-CV-API -->
     <g transform="translate(24, 262)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#FF1E42"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">AirNote</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FF4D6D" text-anchor="end">ANDROID</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Clean, modern Android note-taking app engineered with Jetpack Compose.</text>
-      <rect x="24" y="72" width="68" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="58" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Android</text>
-      <rect x="100" y="72" width="118" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="159" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Jetpack Compose</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#FF1E42"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Store-Intelligence-CV-to-API</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#FF4D6D" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">Computer Vision pipeline packaged into a production Python API.</text>
+      <rect x="22" y="69" width="84" height="21" rx="5" fill="#1A1230" stroke="#FF1E42" stroke-width="0.9"/>
+      <text x="64" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#FF4D6D" text-anchor="middle">Python</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-04-22</text>
     </g>
 
-    <!-- Row 3 Right: EV Data Analysis -->
+    <!-- Row 3 Right: Customer-Retention-Churn -->
     <g transform="translate(512, 262)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#00E5FF"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">EV Data Analysis &amp; ML</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#00E5FF" text-anchor="end">ANALYTICS</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">End-to-end EDA on EV adoption trends with Power BI visual dashboards.</text>
-      <rect x="24" y="72" width="62" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="55" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Python</text>
-      <rect x="94" y="72" width="62" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="125" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Pandas</text>
-      <rect x="164" y="72" width="74" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="201" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Power BI</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#00E5FF"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Customer-Retention-Churn</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#00E5FF" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">Data-driven analysis of customer churn &amp; retention patterns.</text>
+      <rect x="22" y="69" width="118" height="21" rx="5" fill="#1A1230" stroke="#00E5FF" stroke-width="0.9"/>
+      <text x="81" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#00E5FF" text-anchor="middle">Analytics / Docs</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2025-11-05</text>
     </g>
 
-    <!-- Row 4 Left: POGO -->
+    <!-- Row 4 Left: Autism-Prediction -->
     <g transform="translate(24, 382)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#00E5FF"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">POGO — Mini Jarvis AI</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#00E5FF" text-anchor="end">AUTOMATION</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Voice-controlled desktop assistant for search, reminders &amp; OS tasks.</text>
-      <rect x="24" y="72" width="62" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="55" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Python</text>
-      <rect x="94" y="72" width="78" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="133" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Speech AI</text>
-      <rect x="180" y="72" width="84" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="222" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Automation</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#00E5FF"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14.5" font-weight="800" fill="#FFFFFF">Autism-Prediction</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#00E5FF" text-anchor="end">★ 1</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">ML classification pipeline built in Jupyter Notebook &amp; Python.</text>
+      <rect x="22" y="69" width="124" height="21" rx="5" fill="#1A1230" stroke="#00E5FF" stroke-width="0.9"/>
+      <text x="84" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#00E5FF" text-anchor="middle">Jupyter Notebook</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2025-06-21</text>
     </g>
 
-    <!-- Row 4 Right: ParkEase -->
+    <!-- Row 4 Right: supply_chain_logistic_analytics -->
     <g transform="translate(512, 382)">
-      <rect width="464" height="106" rx="12" fill="url(#panelSurf)" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.8"/>
-      <rect x="0" y="0" width="6" height="106" rx="2" fill="#FF1E42"/>
-      <text x="24" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">ParkEase</text>
-      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#FF4D6D" text-anchor="end">MOBILE</text>
-      <text x="24" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#C4CCE8">Real-time parking slot tracking &amp; booking with Firebase &amp; Google Maps.</text>
-      <rect x="24" y="72" width="52" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="50" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Java</text>
-      <rect x="84" y="72" width="74" height="20" rx="5" fill="#0B1328" stroke="#00E5FF" stroke-width="0.9"/>
-      <text x="121" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#70F3FF" text-anchor="middle">Firebase</text>
-      <rect x="166" y="72" width="58" height="20" rx="5" fill="#1A0B1A" stroke="#FF1E42" stroke-width="0.9"/>
-      <text x="195" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF8FA3" text-anchor="middle">Maps</text>
+      <rect width="464" height="104" rx="12" fill="#100D22" stroke="#FF1E42" stroke-width="1.4" stroke-opacity="0.82"/>
+      <rect x="0" y="0" width="6" height="104" rx="2" fill="#FF1E42"/>
+      <text x="22" y="31" font-family="'Segoe UI',sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">supply_chain_logistic_analytics</text>
+      <text x="442" y="30" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#FF4D6D" text-anchor="end">LATEST</text>
+      <text x="22" y="54" font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#BFC8E6">Supply chain &amp; logistics analytics repository (most recently updated).</text>
+      <rect x="22" y="69" width="118" height="21" rx="5" fill="#1A1230" stroke="#FF1E42" stroke-width="0.9"/>
+      <text x="81" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#FF4D6D" text-anchor="middle">Analytics / Docs</text>
+      <text x="442" y="83" font-family="'Fira Code',monospace" font-size="10" fill="#8D99C9" text-anchor="end">UPDATED 2026-12-03</text>
     </g>
   </g>
 </svg>
