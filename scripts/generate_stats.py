@@ -1,7 +1,7 @@
-"""Auto-generate Spider-Verse neon SVG analytics cards from live GitHub data.
+"""Auto-generate animated Spider-Verse SVG analytics cards from live GitHub data.
 
 Uses only Python stdlib so it runs anywhere (locally or in GitHub Actions)
-with zero pip installs required.
+with zero pip installs required. Pure SVG CSS/SMIL animations — zero GIFs.
 """
 
 from __future__ import annotations
@@ -48,15 +48,12 @@ def fetch_profile_data() -> dict:
         page += 1
 
     total_stars = sum(r.get("stargazers_count", 0) for r in repos)
-    total_forks = sum(r.get("forks_count", 0) for r in repos)
-
     lang_counts: Counter[str] = Counter()
     for r in repos:
         lang = r.get("language")
         if lang:
             lang_counts[lang] += 1
 
-    # Repo push activity by month (last 12 months)
     month_counts: Counter[str] = Counter()
     for r in repos:
         pushed = r.get("pushed_at") or r.get("updated_at") or ""
@@ -88,7 +85,6 @@ def fetch_profile_data() -> dict:
         "following": user.get("following", 0),
         "created_year": (user.get("created_at") or "2022")[:4],
         "total_stars": total_stars,
-        "total_forks": total_forks,
         "languages": lang_counts.most_common(7),
         "total_lang_repos": sum(lang_counts.values()) or 1,
         "months_series": months_series,
@@ -107,11 +103,10 @@ def xml_escape(text: str) -> str:
 
 
 def render_stats_dashboard(data: dict) -> str:
-    palette = ["#FF1E42", "#00E5FF", "#C77DFF", "#FF79C6", "#00FF9F", "#FF9F1C", "#FFFFFF"]
+    palette = ["#FF1E42", "#00E5FF", "#C77DFF", "#FF79C6", "#00FF9F", "#FFFFFF"]
     langs = data["languages"]
     total = data["total_lang_repos"]
 
-    # Build Spider-Web Donut Arcs (radius = 68, center = 485, 160)
     cx, cy, r = 490, 158, 66
     circumference = 2 * math.pi * r
     offset = 0.0
@@ -129,14 +124,13 @@ def render_stats_dashboard(data: dict) -> str:
         offset += pct * circumference
 
         y = 78 + i * 32
-        bar_w = max(int(pct * 210), 10)
         bar_rows.append(
             f'<text x="665" y="{y}" font-family="\'Fira Code\',monospace" font-size="11.5" '
             f'font-weight="600" fill="#F0F5FF">{xml_escape(lang[:16])}</text>'
             f'<text x="955" y="{y}" font-family="\'Fira Code\',monospace" font-size="11" '
             f'fill="{color}" text-anchor="end">{count} ({pct*100:.1f}%)</text>'
             f'<rect x="665" y="{y+6}" width="290" height="7" rx="3.5" fill="#17142E"/>'
-            f'<rect x="665" y="{y+6}" width="{int(pct*290)}" height="7" rx="3.5" fill="{color}"/>'
+            f'<rect class="bar-grow" x="665" y="{y+6}" width="{int(pct*290)}" height="7" rx="3.5" fill="{color}"/>'
         )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" height="310">
@@ -159,50 +153,56 @@ def render_stats_dashboard(data: dict) -> str:
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
     <clipPath id="sdClip"><rect x="2" y="2" width="996" height="306" rx="16"/></clipPath>
+    <style>
+      .orbit {{ transform-origin: 490px 158px; animation: spinOrbit 18s linear infinite; }}
+      .orbit-inner {{ transform-origin: 490px 158px; animation: spinOrbitRev 28s linear infinite; }}
+      .kpi-red {{ animation: glowRed 3.2s ease-in-out infinite; }}
+      .kpi-blue {{ animation: glowBlue 3.2s ease-in-out 1.6s infinite; }}
+      .led-blink {{ animation: ledBlink 1.4s ease-in-out infinite; }}
+      .bar-grow {{ transform-box: fill-box; transform-origin: left center; animation: growX 1.6s ease-out both; }}
+      @keyframes spinOrbit {{ from {{ transform: rotate(0deg); }} to {{ transform: rotate(360deg); }} }}
+      @keyframes spinOrbitRev {{ from {{ transform: rotate(360deg); }} to {{ transform: rotate(0deg); }} }}
+      @keyframes glowRed {{ 0%, 100% {{ stroke-opacity: 0.95; stroke-width: 1.8; }} 50% {{ stroke-opacity: 0.4; stroke-width: 1.1; }} }}
+      @keyframes glowBlue {{ 0%, 100% {{ stroke-opacity: 0.95; stroke-width: 1.8; }} 50% {{ stroke-opacity: 0.4; stroke-width: 1.1; }} }}
+      @keyframes ledBlink {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.25; }} }}
+      @keyframes growX {{ from {{ transform: scaleX(0); }} to {{ transform: scaleX(1); }} }}
+    </style>
   </defs>
   <g clip-path="url(#sdClip)">
     <rect width="1000" height="310" fill="url(#sdBg)"/>
     <rect width="1000" height="310" fill="url(#sdDots)"/>
-
-    <!-- Top Telemetry Bar -->
     <rect x="0" y="0" width="1000" height="38" fill="#060612" opacity="0.95"/>
     <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#sdBorder)" stroke-width="1.4"/>
-    <text x="24" y="24" font-family="'Fira Code',monospace" font-size="12" font-weight="700" fill="#FF4D6D" letter-spacing="1.5">SPIDER-HUD // LIVE GITHUB TELEMETRY</text>
+    <circle class="led-blink" cx="24" cy="19" r="4" fill="#00FF9F"/>
+    <text x="36" y="24" font-family="'Fira Code',monospace" font-size="12" font-weight="700" fill="#FF4D6D" letter-spacing="1.5">SPIDER-HUD // LIVE GITHUB TELEMETRY</text>
     <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#00E5FF" text-anchor="end">AUTO-SYNC · {xml_escape(data["updated_utc"])}</text>
-
-    <!-- Left 2x2 KPI Cards -->
     <g transform="translate(26, 62)">
-      <rect width="152" height="96" rx="12" fill="#130D24" stroke="#FF1E42" stroke-width="1.4"/>
+      <rect class="kpi-red" width="152" height="96" rx="12" fill="#130D24" stroke="#FF1E42" stroke-width="1.6"/>
       <text x="76" y="48" font-family="'Segoe UI',sans-serif" font-size="38" font-weight="900" fill="#FFFFFF" text-anchor="middle" filter="url(#sdGlow)">{data["public_repos"]}</text>
       <text x="76" y="72" font-family="'Fira Code',monospace" font-size="10.5" font-weight="600" fill="#FF4D6D" text-anchor="middle" letter-spacing="1.2">PUBLIC REPOS</text>
     </g>
     <g transform="translate(194, 62)">
-      <rect width="152" height="96" rx="12" fill="#0D1528" stroke="#00E5FF" stroke-width="1.4"/>
+      <rect class="kpi-blue" width="152" height="96" rx="12" fill="#0D1528" stroke="#00E5FF" stroke-width="1.6"/>
       <text x="76" y="48" font-family="'Segoe UI',sans-serif" font-size="38" font-weight="900" fill="#FFFFFF" text-anchor="middle" filter="url(#sdGlow)">{data["total_stars"]}</text>
       <text x="76" y="72" font-family="'Fira Code',monospace" font-size="10.5" font-weight="600" fill="#00E5FF" text-anchor="middle" letter-spacing="1.2">TOTAL STARS</text>
     </g>
     <g transform="translate(26, 174)">
-      <rect width="152" height="96" rx="12" fill="#0D1528" stroke="#00E5FF" stroke-width="1.4"/>
+      <rect class="kpi-blue" width="152" height="96" rx="12" fill="#0D1528" stroke="#00E5FF" stroke-width="1.6"/>
       <text x="76" y="48" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="900" fill="#FFFFFF" text-anchor="middle">{data["followers"]} / {data["following"]}</text>
       <text x="76" y="72" font-family="'Fira Code',monospace" font-size="10" font-weight="600" fill="#00E5FF" text-anchor="middle" letter-spacing="1">FOLLOWERS / ING</text>
     </g>
     <g transform="translate(194, 174)">
-      <rect width="152" height="96" rx="12" fill="#130D24" stroke="#FF1E42" stroke-width="1.4"/>
+      <rect class="kpi-red" width="152" height="96" rx="12" fill="#130D24" stroke="#FF1E42" stroke-width="1.6"/>
       <text x="76" y="48" font-family="'Segoe UI',sans-serif" font-size="34" font-weight="900" fill="#FFFFFF" text-anchor="middle">{xml_escape(data["created_year"])}</text>
       <text x="76" y="72" font-family="'Fira Code',monospace" font-size="10.5" font-weight="600" fill="#FF4D6D" text-anchor="middle" letter-spacing="1.2">ACTIVE SINCE</text>
     </g>
-
-    <!-- Center Web-Ring Language Donut -->
-    <circle cx="{cx}" cy="{cy}" r="84" fill="none" stroke="#FF1E42" stroke-width="0.9" stroke-dasharray="6,6" opacity="0.5"/>
+    <g class="orbit"><circle cx="{cx}" cy="{cy}" r="85" fill="none" stroke="#FF1E42" stroke-width="1.2" stroke-dasharray="10,7" opacity="0.65"/></g>
+    <g class="orbit-inner"><circle cx="{cx}" cy="{cy}" r="93" fill="none" stroke="#00E5FF" stroke-width="0.9" stroke-dasharray="4,10" opacity="0.45"/></g>
     <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#181533" stroke-width="15"/>
     {"".join(donut_segments)}
     <text x="{cx}" y="{cy - 4}" font-family="'Segoe UI',sans-serif" font-size="22" font-weight="900" fill="#FFFFFF" text-anchor="middle">{len(langs)}</text>
     <text x="{cx}" y="{cy + 14}" font-family="'Fira Code',monospace" font-size="9.5" fill="#00E5FF" text-anchor="middle" letter-spacing="1">LANGUAGES</text>
-
-    <!-- Vertical Divider -->
     <line x1="634" y1="62" x2="634" y2="270" stroke="url(#sdBorder)" stroke-width="1" stroke-dasharray="4,4" opacity="0.45"/>
-
-    <!-- Right Language Power Bars -->
     <text x="665" y="57" font-family="'Fira Code',monospace" font-size="11" font-weight="700" fill="#00E5FF" letter-spacing="1.4">// REPOSITORY LANGUAGE SHARE</text>
     {"".join(bar_rows)}
   </g>
@@ -214,6 +214,7 @@ def render_stats_dashboard(data: dict) -> str:
 def render_activity_graph(data: dict) -> str:
     series = data["months_series"]
     max_val = max((v for _, v in series), default=1) or 1
+    peak_label = max(series, key=lambda kv: kv[1])[0]
 
     left, right, top, bottom = 68, 956, 76, 224
     w = right - left
@@ -222,22 +223,29 @@ def render_activity_graph(data: dict) -> str:
     pts = []
     nodes = []
     x_labels = []
+    peak_x, peak_y = left, bottom
     for i, (label, val) in enumerate(series):
         x = left + (i / (len(series) - 1)) * w
         y = bottom - (val / max_val) * (h - 14)
         pts.append((x, y))
-        color = "#FF1E42" if val == max_val and val > 0 else "#00E5FF"
+        is_peak = val == max_val and val > 0 and label == peak_label
+        if is_peak:
+            peak_x, peak_y = x, y
+        color = "#FF1E42" if is_peak else "#00E5FF"
         nodes.append(
-            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#070714" stroke="{color}" stroke-width="2.2"/>'
+            f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{"6" if is_peak else "4.5"}" '
+            f'fill="#070714" stroke="{color}" stroke-width="{"2.8" if is_peak else "2.2"}"/>'
         )
         if val > 0:
             nodes.append(
                 f'<text x="{x:.1f}" y="{y - 12:.1f}" font-family="\'Fira Code\',monospace" '
-                f'font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">{val}</text>'
+                f'font-size="{"11" if is_peak else "10"}" font-weight="700" '
+                f'fill="{"#FF4D6D" if is_peak else "#FFFFFF"}" text-anchor="middle">{val}</text>'
             )
         x_labels.append(
             f'<text x="{x:.1f}" y="246" font-family="\'Fira Code\',monospace" '
-            f'font-size="10.5" fill="#9AA8D6" text-anchor="middle">{label}</text>'
+            f'font-size="10.5" fill="{"#FF4D6D" if is_peak else "#9AA8D6"}" '
+            f'font-weight="{"700" if is_peak else "400"}" text-anchor="middle">{label}</text>'
         )
 
     line_d = "M " + " L ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
@@ -260,7 +268,7 @@ def render_activity_graph(data: dict) -> str:
       <stop offset="100%" stop-color="#070B1E"/>
     </linearGradient>
     <linearGradient id="agArea" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.42"/>
+      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.44"/>
       <stop offset="55%" stop-color="#8A2BE2" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.02"/>
     </linearGradient>
@@ -269,22 +277,32 @@ def render_activity_graph(data: dict) -> str:
       <stop offset="50%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#00E5FF"/>
     </linearGradient>
-    <filter id="agGlow" x="-10%" y="-30%" width="120%" height="160%">
-      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+    <filter id="agGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <path id="pulsePath" d="{line_d}"/>
     <clipPath id="agClip"><rect x="2" y="2" width="996" height="268" rx="16"/></clipPath>
+    <style>
+      .draw-line {{ stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: drawPulse 2.4s ease-out forwards; }}
+      .radar-ring {{ transform-origin: {peak_x:.1f}px {peak_y:.1f}px; animation: radarPing 2.2s ease-out infinite; }}
+      @keyframes drawPulse {{ to {{ stroke-dashoffset: 0; }} }}
+      @keyframes radarPing {{ 0% {{ transform: scale(1); opacity: 0.9; }} 100% {{ transform: scale(4.2); opacity: 0; }} }}
+    </style>
   </defs>
   <g clip-path="url(#agClip)">
     <rect width="1000" height="272" fill="url(#agBg)"/>
     <rect x="0" y="0" width="1000" height="38" fill="#060612" opacity="0.95"/>
     <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#agLine)" stroke-width="1.3"/>
     <text x="24" y="24" font-family="'Fira Code',monospace" font-size="12" font-weight="700" fill="#00E5FF" letter-spacing="1.5">SPIDER-SENSE // REPOSITORY ACTIVITY PULSE (LAST 12 MONTHS)</text>
-    <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#FF4D6D" text-anchor="end">REPOS PUSHED PER MONTH</text>
-
+    <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#FF4D6D" text-anchor="end">PEAK {max_val} ({peak_label.upper()})</text>
     {"".join(grid_lines)}
     <path d="{area_d}" fill="url(#agArea)"/>
-    <path d="{line_d}" fill="none" stroke="url(#agLine)" stroke-width="2.8" filter="url(#agGlow)"/>
+    <path class="draw-line" d="{line_d}" fill="none" stroke="url(#agLine)" stroke-width="2.8" filter="url(#agGlow)"/>
+    <circle r="5.5" fill="#FFFFFF" filter="url(#agGlow)">
+      <animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#pulsePath"/></animateMotion>
+    </circle>
+    <circle class="radar-ring" cx="{peak_x:.1f}" cy="{peak_y:.1f}" r="6" fill="none" stroke="#FF1E42" stroke-width="2"/>
     {"".join(nodes)}
     {"".join(x_labels)}
   </g>
@@ -354,7 +372,7 @@ def main() -> None:
     (ASSETS_DIR / "activity-graph.svg").write_text(render_activity_graph(data), encoding="utf-8")
     (ASSETS_DIR / "projects.svg").write_text(render_projects_grid(data), encoding="utf-8")
     print(
-        f"Updated SVGs for {data['username']}: "
+        f"Updated animated SVGs for {data['username']}: "
         f"{data['public_repos']} repos, {data['total_stars']} stars, "
         f"{data['followers']} followers"
     )

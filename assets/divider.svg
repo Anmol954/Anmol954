@@ -7,30 +7,41 @@
       <stop offset="82%" stop-color="#00E5FF"/>
       <stop offset="100%" stop-color="#050510" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FF1E42" stop-opacity="0"/>
+    </linearGradient>
     <filter id="spGlow" x="-20%" y="-80%" width="140%" height="260%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <style>
+      .node-pulse { transform-origin: 500px 19px; animation: nodeBeat 2.4s ease-in-out infinite; }
+      @keyframes nodeBeat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+    </style>
   </defs>
 
   <!-- Silk web strand -->
   <line x1="20" y1="19" x2="980" y2="19" stroke="url(#webLine)" stroke-width="1.8" filter="url(#spGlow)"/>
 
-  <!-- Subtle diagonal anchor strands -->
-  <g stroke="#FF1E42" stroke-width="1" opacity="0.45">
+  <!-- Traveling neon energy pulse -->
+  <rect x="-180" y="17" width="180" height="4" rx="2" fill="url(#pulseBeam)" filter="url(#spGlow)">
+    <animate attributeName="x" values="-180;1000" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Anchor strands -->
+  <g stroke="#FF1E42" stroke-width="1" opacity="0.5">
     <line x1="420" y1="19" x2="404" y2="7"/>
     <line x1="420" y1="19" x2="404" y2="31"/>
   </g>
-  <g stroke="#00E5FF" stroke-width="1" opacity="0.45">
+  <g stroke="#00E5FF" stroke-width="1" opacity="0.5">
     <line x1="580" y1="19" x2="596" y2="7"/>
     <line x1="580" y1="19" x2="596" y2="31"/>
   </g>
 
-  <!-- Center minimalist spider emblem node -->
-  <g transform="translate(500, 19)">
+  <!-- Center breathing spider emblem node -->
+  <g class="node-pulse" transform="translate(500, 19)">
     <circle cx="0" cy="0" r="13" fill="#080817" stroke="#FF1E42" stroke-width="1.6" filter="url(#spGlow)"/>
     <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round">
       <ellipse cx="0" cy="-2" rx="2.4" ry="3"/>
