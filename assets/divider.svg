@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 36" width="100%" height="36">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 38" width="100%" height="38">
   <defs>
-    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050511" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#00F5FF"/>
-      <stop offset="50%" stop-color="#9D4EDD"/>
-      <stop offset="82%" stop-color="#FF00AA"/>
-      <stop offset="100%" stop-color="#050511" stop-opacity="0"/>
+    <linearGradient id="webLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050510" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FF1E42"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#050510" stop-opacity="0"/>
     </linearGradient>
-    <filter id="divGlow" x="-10%" y="-80%" width="120%" height="260%">
+    <filter id="spGlow" x="-20%" y="-80%" width="140%" height="260%">
       <feGaussianBlur stdDeviation="2.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
@@ -16,19 +16,27 @@
     </filter>
   </defs>
 
-  <!-- Base neon line -->
-  <line x1="20" y1="18" x2="980" y2="18" stroke="url(#divGrad)" stroke-width="1.6" filter="url(#divGlow)"/>
+  <!-- Silk web strand -->
+  <line x1="20" y1="19" x2="980" y2="19" stroke="url(#webLine)" stroke-width="1.8" filter="url(#spGlow)"/>
 
-  <!-- Traveling neon pulse -->
-  <rect x="0" y="16.5" width="140" height="3" rx="1.5" fill="#00F5FF" opacity="0.9" filter="url(#divGlow)">
-    <animate attributeName="x" values="-140;1000" dur="4.2s" repeatCount="indefinite"/>
-  </rect>
+  <!-- Subtle diagonal anchor strands -->
+  <g stroke="#FF1E42" stroke-width="1" opacity="0.45">
+    <line x1="420" y1="19" x2="404" y2="7"/>
+    <line x1="420" y1="19" x2="404" y2="31"/>
+  </g>
+  <g stroke="#00E5FF" stroke-width="1" opacity="0.45">
+    <line x1="580" y1="19" x2="596" y2="7"/>
+    <line x1="580" y1="19" x2="596" y2="31"/>
+  </g>
 
-  <!-- Geometric Center Diamond Cluster -->
-  <g transform="translate(500, 18)">
-    <polygon points="0,-10 10,0 0,10 -10,0" fill="#090A1F" stroke="#00F5FF" stroke-width="1.8" filter="url(#divGlow)"/>
-    <polygon points="0,-4 4,0 0,4 -4,0" fill="#FF00AA"/>
-    <polygon points="-24,0 -18,-5 -12,0 -18,5" fill="#090A1F" stroke="#9D4EDD" stroke-width="1.3"/>
-    <polygon points="24,0 18,-5 12,0 18,5" fill="#090A1F" stroke="#9D4EDD" stroke-width="1.3"/>
+  <!-- Center minimalist spider emblem node -->
+  <g transform="translate(500, 19)">
+    <circle cx="0" cy="0" r="13" fill="#080817" stroke="#FF1E42" stroke-width="1.6" filter="url(#spGlow)"/>
+    <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round">
+      <ellipse cx="0" cy="-2" rx="2.4" ry="3"/>
+      <ellipse cx="0" cy="3" rx="3.4" ry="4.4"/>
+      <path d="M -2,-2 L -6,-7 M -3,0 L -8,-1 M -3,2 L -8,5 M -2,4 L -6,9" fill="none"/>
+      <path d="M 2,-2 L 6,-7 M 3,0 L 8,-1 M 3,2 L 8,5 M 2,4 L 6,9" fill="none"/>
+    </g>
   </g>
 </svg>

@@ -1,199 +1,199 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="100%" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" height="320">
   <defs>
-    <!-- Background Gradient -->
-    <radialGradient id="bgGlow" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#1A0B3B"/>
-      <stop offset="50%" stop-color="#0B0B24"/>
-      <stop offset="100%" stop-color="#050511"/>
+    <!-- Deep Spider-Verse Night Sky -->
+    <radialGradient id="svBg" cx="50%" cy="46%" r="70%">
+      <stop offset="0%" stop-color="#1B0A22"/>
+      <stop offset="52%" stop-color="#0B0B1E"/>
+      <stop offset="100%" stop-color="#04040C"/>
     </radialGradient>
 
-    <!-- Neon Text Gradient -->
-    <linearGradient id="neonText" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5FF">
-        <animate attributeName="stop-color" values="#00F5FF;#9D4EDD;#FF00AA;#00F5FF" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#FF00AA">
-        <animate attributeName="stop-color" values="#FF00AA;#00F5FF;#9D4EDD;#FF00AA" dur="8s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
+    <!-- Red & Cyan Ambient Glows -->
+    <radialGradient id="redAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF1E42" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FF1E42" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
 
     <!-- Border & Accent Gradients -->
-    <linearGradient id="cyanMagenta" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5FF"/>
-      <stop offset="50%" stop-color="#9D4EDD"/>
-      <stop offset="100%" stop-color="#FF00AA"/>
+    <linearGradient id="spideyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="48%" stop-color="#C9184A"/>
+      <stop offset="52%" stop-color="#00A8FF"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
     </linearGradient>
 
-    <linearGradient id="gridFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0"/>
-      <stop offset="35%" stop-color="#9D4EDD" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#FF00AA" stop-opacity="0.65"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8F9FF"/>
+      <stop offset="100%" stop-color="#E2F7FF"/>
     </linearGradient>
 
-    <!-- Glow Filter -->
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <!-- Comic Halftone Dot Pattern -->
+    <pattern id="halftone" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.4" fill="#FF1E42" fill-opacity="0.14"/>
+      <circle cx="12" cy="12" r="1.1" fill="#00E5FF" fill-opacity="0.12"/>
+    </pattern>
+
+    <!-- Subtle Web Pattern Accent -->
+    <filter id="neonRed" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="10" result="blur"/>
+    <filter id="neonBlue" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <!-- Scanline Pattern -->
-    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#00F5FF" stroke-width="0.4" stroke-opacity="0.06"/>
-    </pattern>
-
-    <!-- Hex Dot Pattern -->
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="14" cy="14" r="0.9" fill="#00F5FF" fill-opacity="0.16"/>
-    </pattern>
-
-    <clipPath id="roundedFrame">
-      <rect x="2" y="2" width="996" height="296" rx="18"/>
+    <clipPath id="hdrClip">
+      <rect x="3" y="3" width="994" height="314" rx="18"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#roundedFrame)">
-    <!-- Deep Space Base -->
-    <rect width="1000" height="300" fill="url(#bgGlow)"/>
-    <rect width="1000" height="300" fill="url(#dotGrid)"/>
+  <g clip-path="url(#hdrClip)">
+    <!-- Base & Halftone -->
+    <rect width="1000" height="320" fill="url(#svBg)"/>
+    <rect width="1000" height="320" fill="url(#halftone)"/>
 
-    <!-- Ambient Neon Orbs -->
-    <ellipse cx="180" cy="70" rx="190" ry="90" fill="#00F5FF" opacity="0.07" filter="url(#softGlow)">
-      <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="820" cy="90" rx="200" ry="95" fill="#FF00AA" opacity="0.08" filter="url(#softGlow)">
-      <animate attributeName="cx" values="820;760;820" dur="12s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="500" cy="240" rx="280" ry="60" fill="#9D4EDD" opacity="0.16" filter="url(#softGlow)"/>
+    <!-- Dual Atmospheric Glows -->
+    <circle cx="230" cy="130" r="220" fill="url(#redAura)"/>
+    <circle cx="770" cy="160" r="230" fill="url(#blueAura)"/>
 
-    <!-- Synthwave Perspective Grid (Floor) -->
-    <g stroke="url(#gridFade)" stroke-width="1" fill="none">
-      <!-- Horizontal perspective lines -->
-      <line x1="0" y1="222" x2="1000" y2="222" opacity="0.25"/>
-      <line x1="0" y1="236" x2="1000" y2="236" opacity="0.38"/>
-      <line x1="0" y1="254" x2="1000" y2="254" opacity="0.55"/>
-      <line x1="0" y1="276" x2="1000" y2="276" opacity="0.72"/>
-      <!-- Perspective rays -->
-      <line x1="500" y1="210" x2="-150" y2="310"/>
-      <line x1="500" y1="210" x2="40" y2="310"/>
-      <line x1="500" y1="210" x2="200" y2="310"/>
-      <line x1="500" y1="210" x2="350" y2="310"/>
-      <line x1="500" y1="210" x2="500" y2="310"/>
-      <line x1="500" y1="210" x2="650" y2="310"/>
-      <line x1="500" y1="210" x2="800" y2="310"/>
-      <line x1="500" y1="210" x2="960" y2="310"/>
-      <line x1="500" y1="210" x2="1150" y2="310"/>
+    <!-- Diagonal Spider-Verse Comic Slash Shapes -->
+    <polygon points="0,0 320,0 140,320 0,320" fill="#FF1E42" opacity="0.06"/>
+    <polygon points="1000,0 690,0 850,320 1000,320" fill="#00E5FF" opacity="0.06"/>
+
+    <!-- Top-Left Radial Spider Web -->
+    <g stroke="#FF1E42" stroke-width="1" fill="none" opacity="0.38">
+      <!-- Radial spokes -->
+      <line x1="0" y1="0" x2="290" y2="30"/>
+      <line x1="0" y1="0" x2="255" y2="115"/>
+      <line x1="0" y1="0" x2="185" y2="195"/>
+      <line x1="0" y1="0" x2="105" y2="255"/>
+      <line x1="0" y1="0" x2="28" y2="290"/>
+      <!-- Curved rings -->
+      <path d="M 65,7 Q 54,28 57,30 Q 42,46 41,44 Q 26,56 23,55 Q 10,63 6,65"/>
+      <path d="M 125,13 Q 104,48 110,50 Q 82,80 79,84 Q 50,104 45,110 Q 22,120 12,125"/>
+      <path d="M 190,20 Q 158,72 167,76 Q 124,120 121,128 Q 76,158 69,167 Q 34,182 18,190"/>
+      <path d="M 260,27 Q 214,96 228,103 Q 168,162 164,174 Q 104,214 93,227 Q 45,246 25,260"/>
     </g>
 
-    <!-- Horizon Neon Line -->
-    <line x1="0" y1="222" x2="1000" y2="222" stroke="url(#cyanMagenta)" stroke-width="1.5" opacity="0.75" filter="url(#glow)"/>
-
-    <!-- Left Cyber Circuit Traces -->
-    <g stroke="#00F5FF" stroke-width="1.4" fill="none" opacity="0.55">
-      <polyline points="0,78 58,78 78,98 135,98"/>
-      <circle cx="138" cy="98" r="3" fill="#00F5FF"/>
-      <polyline points="0,126 42,126 62,146 110,146"/>
-      <circle cx="113" cy="146" r="2.5" fill="#00FF9F" stroke="#00FF9F"/>
-      <polyline points="0,174 36,174 54,192 92,192"/>
-      <circle cx="95" cy="192" r="2.5" fill="#FF00AA" stroke="#FF00AA"/>
+    <!-- Bottom-Right Radial Spider Web -->
+    <g stroke="#00E5FF" stroke-width="1" fill="none" opacity="0.36">
+      <line x1="1000" y1="320" x2="710" y2="290"/>
+      <line x1="1000" y1="320" x2="745" y2="205"/>
+      <line x1="1000" y1="320" x2="815" y2="125"/>
+      <line x1="1000" y1="320" x2="895" y2="65"/>
+      <line x1="1000" y1="320" x2="972" y2="30"/>
+      <path d="M 935,313 Q 946,292 943,290 Q 958,274 959,276 Q 974,264 977,265 Q 990,257 994,255"/>
+      <path d="M 875,307 Q 896,272 890,270 Q 918,240 921,236 Q 950,216 955,210 Q 978,200 988,195"/>
+      <path d="M 810,300 Q 842,248 833,244 Q 876,200 879,192 Q 924,162 931,153 Q 966,138 982,130"/>
+      <path d="M 740,293 Q 786,224 772,217 Q 832,158 836,146 Q 896,106 907,93 Q 955,74 975,60"/>
     </g>
 
-    <!-- Right Cyber Circuit Traces -->
-    <g stroke="#FF00AA" stroke-width="1.4" fill="none" opacity="0.55">
-      <polyline points="1000,78 942,78 922,98 865,98"/>
-      <circle cx="862" cy="98" r="3" fill="#FF00AA"/>
-      <polyline points="1000,126 958,126 938,146 890,146"/>
-      <circle cx="887" cy="146" r="2.5" fill="#00F5FF" stroke="#00F5FF"/>
-      <polyline points="1000,174 964,174 946,192 908,192"/>
-      <circle cx="905" cy="192" r="2.5" fill="#00FF9F" stroke="#00FF9F"/>
+    <!-- Stylized Center Spider Emblem (Behind Title, Subtle) -->
+    <g transform="translate(500, 152)" opacity="0.22" fill="#FF1E42" stroke="#FF1E42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Body -->
+      <ellipse cx="0" cy="-16" rx="11" ry="15"/>
+      <ellipse cx="0" cy="18" rx="18" ry="26"/>
+      <!-- Legs Left -->
+      <path d="M -9,-22 L -36,-50 L -54,-92" fill="none" stroke-width="4.5"/>
+      <path d="M -11,-12 L -56,-34 L -84,-68" fill="none" stroke-width="4.5"/>
+      <path d="M -12,4 L -56,20 L -78,66" fill="none" stroke-width="4.5"/>
+      <path d="M -12,18 L -42,46 L -54,96" fill="none" stroke-width="4.5"/>
+      <!-- Legs Right -->
+      <path d="M 9,-22 L 36,-50 L 54,-92" fill="none" stroke-width="4.5"/>
+      <path d="M 11,-12 L 56,-34 L 84,-68" fill="none" stroke-width="4.5"/>
+      <path d="M 12,4 L 56,20 L 78,66" fill="none" stroke-width="4.5"/>
+      <path d="M 12,18 L 42,46 L 54,96" fill="none" stroke-width="4.5"/>
     </g>
 
-    <!-- Corner HUD Brackets -->
-    <g stroke="#00F5FF" stroke-width="2" fill="none" opacity="0.85">
-      <polyline points="22,46 22,22 46,22"/>
-      <polyline points="22,254 22,278 46,278"/>
-    </g>
-    <g stroke="#FF00AA" stroke-width="2" fill="none" opacity="0.85">
-      <polyline points="978,46 978,22 954,22"/>
-      <polyline points="978,254 978,278 954,278"/>
-    </g>
-
-    <!-- Twinkling Neon Particles -->
+    <!-- Top-Center Hanging Web Thread + Mini Spider -->
     <g>
-      <circle cx="155" cy="48" r="2" fill="#00F5FF">
-        <animate attributeName="opacity" values="0.2;1;0.2" dur="3.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="290" cy="36" r="1.5" fill="#FF00AA">
-        <animate attributeName="opacity" values="1;0.2;1" dur="2.7s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="715" cy="42" r="2" fill="#00FF9F">
-        <animate attributeName="opacity" values="0.3;1;0.3" dur="4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="845" cy="54" r="1.8" fill="#00F5FF">
-        <animate attributeName="opacity" values="0.9;0.15;0.9" dur="3.5s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="215" cy="196" r="1.6" fill="#9D4EDD">
-        <animate attributeName="opacity" values="0.25;1;0.25" dur="2.9s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="785" cy="190" r="1.6" fill="#FF00AA">
-        <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.8s" repeatCount="indefinite"/>
-      </circle>
+      <line x1="500" y1="0" x2="500" y2="54" stroke="#E2F7FF" stroke-width="1" opacity="0.55"/>
+      <g transform="translate(500, 56)" fill="#FF1E42" stroke="#FF1E42" stroke-width="1.3" stroke-linecap="round">
+        <ellipse cx="0" cy="-3" rx="3.2" ry="4"/>
+        <ellipse cx="0" cy="4.5" rx="4.6" ry="6"/>
+        <path d="M -3,-4 L -9,-10 L -13,-16" fill="none"/>
+        <path d="M -4,-1 L -12,-5 L -16,-10" fill="none"/>
+        <path d="M -4,2 L -12,6 L -15,13" fill="none"/>
+        <path d="M -3,5 L -9,11 L -11,18" fill="none"/>
+        <path d="M 3,-4 L 9,-10 L 13,-16" fill="none"/>
+        <path d="M 4,-1 L 12,-5 L 16,-10" fill="none"/>
+        <path d="M 4,2 L 12,6 L 15,13" fill="none"/>
+        <path d="M 3,5 L 9,11 L 11,18" fill="none"/>
+      </g>
     </g>
 
-    <!-- Top Tag Pill -->
-    <g transform="translate(500, 56)">
-      <rect x="-152" y="-13" width="304" height="26" rx="13" fill="#0E1230" fill-opacity="0.85" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1"/>
-      <circle cx="-134" cy="0" r="4" fill="#00FF9F">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    <!-- Status Pill -->
+    <g transform="translate(500, 96)">
+      <rect x="-176" y="-12" width="352" height="24" rx="12" fill="#0B0C1E" fill-opacity="0.9" stroke="url(#spideyGrad)" stroke-width="1.2"/>
+      <circle cx="-158" cy="0" r="3.8" fill="#FF1E42">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="6" y="4" font-family="'Segoe UI', 'Fira Code', monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#DDF9FF" text-anchor="middle">OPEN TO WORK · INDIA (HYBRID / REMOTE)</text>
+      <text x="6" y="4" font-family="'Fira Code', 'Consolas', monospace" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#F0F6FF" text-anchor="middle">EARTH-616  ·  OPEN TO WORK (INDIA)</text>
     </g>
 
-    <!-- Main Neon Title -->
-    <text x="500" y="132" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" letter-spacing="6" fill="url(#neonText)" text-anchor="middle" filter="url(#glow)">
+    <!-- Chromatic Glitch Title Layers (Spider-Verse Effect) -->
+    <text x="496" y="169" font-family="'Segoe UI', Impact, system-ui, sans-serif" font-size="60" font-weight="900" letter-spacing="6" fill="#FF1E42" opacity="0.72" text-anchor="middle">
+      ANMOL MADHAV
+      <animate attributeName="x" values="496;494;497;496" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="504" y="173" font-family="'Segoe UI', Impact, system-ui, sans-serif" font-size="60" font-weight="900" letter-spacing="6" fill="#00E5FF" opacity="0.72" text-anchor="middle">
+      ANMOL MADHAV
+      <animate attributeName="x" values="504;506;503;504" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="500" y="171" font-family="'Segoe UI', Impact, system-ui, sans-serif" font-size="60" font-weight="900" letter-spacing="6" fill="url(#titleGrad)" text-anchor="middle">
       ANMOL MADHAV
     </text>
 
-    <!-- Subtle Underline Glow -->
-    <rect x="310" y="148" width="380" height="2.5" rx="1.25" fill="url(#cyanMagenta)" filter="url(#glow)">
-      <animate attributeName="width" values="320;420;320" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="x" values="340;290;340" dur="5s" repeatCount="indefinite"/>
-    </rect>
+    <!-- Razor-Sharp Dual Accent Underline -->
+    <line x1="255" y1="190" x2="500" y2="190" stroke="#FF1E42" stroke-width="3" filter="url(#neonRed)"/>
+    <line x1="500" y1="190" x2="745" y2="190" stroke="#00E5FF" stroke-width="3" filter="url(#neonBlue)"/>
 
     <!-- Subtitle -->
-    <text x="500" y="182" font-family="'Fira Code', 'Consolas', monospace" font-size="16" font-weight="500" letter-spacing="2" fill="#E6ECFF" text-anchor="middle">
-      <tspan fill="#00F5FF">AI/ML Engineer</tspan>
-      <tspan fill="#9D4EDD">  ✦  </tspan>
-      <tspan fill="#FF79C6">Full-Stack AI</tspan>
-      <tspan fill="#9D4EDD">  ✦  </tspan>
-      <tspan fill="#00FF9F">Data &amp; Systems</tspan>
+    <text x="500" y="226" font-family="'Fira Code', 'Consolas', monospace" font-size="16" font-weight="600" letter-spacing="2" text-anchor="middle">
+      <tspan fill="#FF4D6D">AI/ML Engineer</tspan>
+      <tspan fill="#FFFFFF">  /  </tspan>
+      <tspan fill="#00E5FF">Full-Stack AI</tspan>
+      <tspan fill="#FFFFFF">  /  </tspan>
+      <tspan fill="#E2EAFF">Data &amp; Systems</tspan>
     </text>
 
-    <!-- Bottom Caption on Grid -->
-    <text x="500" y="264" font-family="'Fira Code', 'Consolas', monospace" font-size="12" letter-spacing="3" fill="#B5C0FF" opacity="0.88" text-anchor="middle">
-      &lt;/&gt;  TURNING IDEAS &amp; DATA INTO INTELLIGENT PRODUCTS  &lt;/&gt;
+    <!-- Tagline -->
+    <text x="500" y="266" font-family="'Fira Code', 'Consolas', monospace" font-size="12" letter-spacing="2.6" fill="#B8C4E6" opacity="0.92" text-anchor="middle">
+      WITH GREAT CODE COMES GREAT RESPONSIBILITY
     </text>
 
-    <!-- Animated Scanline Sweep -->
-    <rect x="0" y="-20" width="1000" height="18" fill="#00F5FF" opacity="0.06">
-      <animate attributeName="y" values="-20;310" dur="6s" repeatCount="indefinite"/>
+    <!-- Comic Corner Brackets -->
+    <g stroke="#FF1E42" stroke-width="3" fill="none">
+      <polyline points="20,52 20,20 52,20"/>
+      <polyline points="20,268 20,300 52,300"/>
+    </g>
+    <g stroke="#00E5FF" stroke-width="3" fill="none">
+      <polyline points="980,52 980,20 948,20"/>
+      <polyline points="980,268 980,300 948,300"/>
+    </g>
+
+    <!-- Subtle Glitch Strip Bars -->
+    <rect x="65" y="138" width="58" height="3" fill="#FF1E42" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.1;0.65" dur="2.8s" repeatCount="indefinite"/>
     </rect>
-
-    <!-- CRT Scanline Overlay -->
-    <rect width="1000" height="300" fill="url(#scanlines)"/>
+    <rect x="868" y="182" width="66" height="3" fill="#00E5FF" opacity="0.65">
+      <animate attributeName="opacity" values="0.15;0.7;0.15" dur="3.1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="115" y="150" width="28" height="2" fill="#00E5FF" opacity="0.5"/>
+    <rect x="840" y="168" width="32" height="2" fill="#FF1E42" opacity="0.5"/>
   </g>
 
-  <!-- Outer Neon Border -->
-  <rect x="2" y="2" width="996" height="296" rx="18" fill="none" stroke="url(#cyanMagenta)" stroke-width="2" opacity="0.85"/>
+  <!-- Outer Frame -->
+  <rect x="3" y="3" width="994" height="314" rx="18" fill="none" stroke="url(#spideyGrad)" stroke-width="2.2"/>
 </svg>

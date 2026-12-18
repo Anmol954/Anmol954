@@ -1,70 +1,70 @@
 <a name="top"></a>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ⚡ ANIMATED NEON CYBERPUNK HEADER                                    -->
+<!-- 🕷️ SPIDER-VERSE HERO HEADER (PURE SVG — ZERO GIFs)                  -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Anmol Madhav — Neon Cyberpunk Header"/>
+<img src="./assets/header.svg" width="100%" alt="Anmol Madhav — Spider-Verse Developer Header"/>
 
 <br>
 
 <!-- Navigation Links -->
 <p align="center">
-  <a href="#about"><code>⚡ About</code></a> &nbsp;✦&nbsp;
-  <a href="#tech-stack"><code>🧩 Tech Stack</code></a> &nbsp;✦&nbsp;
-  <a href="#featured-projects"><code>🚀 Projects</code></a> &nbsp;✦&nbsp;
-  <a href="#github-analytics"><code>📊 Analytics</code></a> &nbsp;✦&nbsp;
-  <a href="#currently-exploring"><code>🔮 Exploring</code></a> &nbsp;✦&nbsp;
+  <a href="#about"><code>🕷️ About</code></a> &nbsp;✦&nbsp;
+  <a href="#tech-stack"><code>🕸️ Tech Stack</code></a> &nbsp;✦&nbsp;
+  <a href="#featured-projects"><code>🚀 Missions</code></a> &nbsp;✦&nbsp;
+  <a href="#github-analytics"><code>📊 Stats</code></a> &nbsp;✦&nbsp;
+  <a href="#currently-exploring"><code>⚡ Focus</code></a> &nbsp;✦&nbsp;
   <a href="#connect"><code>🌐 Connect</code></a>
 </p>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ ABOUT ME — NEON TERMINAL CARD                                      -->
+<!-- ◈ ABOUT ME — SPIDER-OS SUIT HUD                                      -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <a name="about"></a>
 
 <div align="center">
 
-## ⚡ `01 //` About Me
+## 🕷️ `01 //` Identity — Earth-616
 
-<img src="./assets/about-card.svg" width="100%" alt="Anmol Madhav Terminal Profile Card"/>
+<img src="./assets/about-card.svg" width="100%" alt="Anmol Madhav Spider-OS Profile Card"/>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ TECH STACK — NEON BENTO GRID                                       -->
+<!-- ◈ TECH STACK — WEB-GRID ARSENAL                                      -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <a name="tech-stack"></a>
 
 <div align="center">
 
-## 🧩 `02 //` Tech Stack
+## 🕸️ `02 //` Tech Arsenal
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Anmol Madhav Neon Tech Stack"/>
+<img src="./assets/tech-stack.svg" width="100%" alt="Anmol Madhav Spider-Man Tech Stack"/>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
-<!-- ◈ FEATURED PROJECTS — NEON CARD GRID                                 -->
+<!-- ◈ FEATURED PROJECTS — MISSION LOG                                    -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <a name="featured-projects"></a>
 
 <div align="center">
 
-## 🚀 `03 //` Featured Projects
+## 🚀 `03 //` Featured Missions
 
 <img src="./assets/projects.svg" width="100%" alt="Anmol Madhav Featured Projects"/>
 
@@ -74,7 +74,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!-- ◈ GITHUB ANALYTICS & TROPHIES                                        -->
@@ -114,7 +114,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!-- ◈ CURRENTLY EXPLORING & FUN FACTS                                    -->
@@ -124,7 +124,7 @@
 
 <div align="center">
 
-## 🔮 `05 //` Currently Exploring &amp; Fun Facts
+## ⚡ `05 //` Spider-Sense &amp; Fun Facts
 
 <table>
   <tr>
@@ -138,11 +138,11 @@
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">⚡ Fun Facts</h3>
+      <h3 align="center">🕷️ Fun Facts</h3>
       <ul>
         <li>☕ Turn caffeine into clean Python, TypeScript, and C++</li>
         <li>📊 Obsessed with uncovering patterns in messy datasets</li>
-        <li>🕷️ Huge Spider-Man fan — neon &amp; cyberpunk UI lover</li>
+        <li>🕷️ Huge Spider-Man fan — <i>With great code comes great responsibility</i></li>
         <li>📚 Currently reading <i>Designing Data-Intensive Applications</i></li>
       </ul>
     </td>
@@ -157,7 +157,7 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="spider-web divider"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!-- ◈ CONNECT WITH ME                                                    -->
@@ -184,7 +184,7 @@
 
 <br>
 
-<img src="./assets/footer.svg" width="100%" alt="Anmol Madhav Neon Wave Footer"/>
+<img src="./assets/footer.svg" width="100%" alt="Anmol Madhav Spider-Man NYC Skyline Footer"/>
 
 </div>
 
@@ -193,10 +193,10 @@
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <details>
-  <summary><sub>🔧 <b>Setup Notes — Optional GitHub Actions</b></sub></summary>
+  <summary><sub>🔧 <b>Setup Notes — Fast Loading SVG Architecture</b></sub></summary>
   <br>
   <ul>
+    <li><b>Zero GIFs:</b> Every banner, divider, HUD card, tech grid, project panel, and skyline footer is a lightweight local SVG stored in <code>./assets/</code> so the page loads instantaneously.</li>
     <li><b>Contribution Snake:</b> Add a <code>.github/workflows/snake.yml</code> workflow using <a href="https://github.com/Platane/snk">Platane/snk</a> outputting <code>github-snake.svg</code> and <code>github-snake-dark.svg</code> to the <code>output</code> branch.</li>
-    <li><b>Custom Neon SVGs:</b> All neon headers, dividers, the terminal bio card, tech stack bento grid, project cards, and wave footer are stored locally in <code>./assets/</code>, so they load reliably with zero third-party rate limits.</li>
   </ul>
 </details>

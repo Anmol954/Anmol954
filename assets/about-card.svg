@@ -1,97 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="100%" height="265">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 272" width="100%" height="272">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0D24"/>
-      <stop offset="60%" stop-color="#110B2B"/>
-      <stop offset="100%" stop-color="#0A0E22"/>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B091A"/>
+      <stop offset="55%" stop-color="#140920"/>
+      <stop offset="100%" stop-color="#070B1E"/>
     </linearGradient>
-    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00F5FF"/>
-      <stop offset="50%" stop-color="#9D4EDD"/>
-      <stop offset="100%" stop-color="#FF00AA"/>
+    <linearGradient id="hudBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF1E42"/>
+      <stop offset="50%" stop-color="#8A2BE2"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
     </linearGradient>
-    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00F5FF"/>
-      <stop offset="50%" stop-color="#9D4EDD"/>
-      <stop offset="100%" stop-color="#FF00AA"/>
-    </linearGradient>
-    <pattern id="diagPattern" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-      <line x1="0" y1="0" x2="0" y2="16" stroke="#9D4EDD" stroke-width="0.6" stroke-opacity="0.1"/>
+    <pattern id="hudDots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="0.9" fill="#FF1E42" fill-opacity="0.14"/>
     </pattern>
-    <filter id="cardGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <filter id="lensGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <clipPath id="termClip">
-      <rect x="2" y="2" width="996" height="261" rx="16"/>
+    <clipPath id="hudClip">
+      <rect x="2" y="2" width="996" height="268" rx="16"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#termClip)">
-    <rect width="1000" height="265" fill="url(#cardBg)"/>
-    <rect width="1000" height="265" fill="url(#diagPattern)"/>
+  <g clip-path="url(#hudClip)">
+    <rect width="1000" height="272" fill="url(#hudBg)"/>
+    <rect width="1000" height="272" fill="url(#hudDots)"/>
 
-    <!-- Title Bar -->
-    <rect x="0" y="0" width="1000" height="38" fill="#070817" opacity="0.92"/>
-    <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#barGrad)" stroke-width="1.2" opacity="0.65"/>
-    <circle cx="24" cy="19" r="6" fill="#FF00AA"/>
-    <circle cx="44" cy="19" r="6" fill="#00F5FF"/>
-    <circle cx="64" cy="19" r="6" fill="#00FF9F"/>
-    <text x="500" y="23" font-family="'Fira Code', 'Consolas', monospace" font-size="12" fill="#9DA7D8" text-anchor="middle">anmol@cyberdeck — ~/profile/neofetch.sh</text>
+    <!-- Top Suit HUD Bar -->
+    <rect x="0" y="0" width="1000" height="40" fill="#070714" opacity="0.95"/>
+    <line x1="0" y1="40" x2="1000" y2="40" stroke="url(#hudBorder)" stroke-width="1.5"/>
+    <polygon points="18,12 30,20 18,28" fill="#FF1E42"/>
+    <text x="42" y="25" font-family="'Fira Code', 'Consolas', monospace" font-size="12" font-weight="700" letter-spacing="1.5" fill="#F2F6FF">SPIDER-OS // v2.6</text>
+    <text x="500" y="25" font-family="'Fira Code', 'Consolas', monospace" font-size="11.5" fill="#9AA8D6" text-anchor="middle">anmol@earth-616  —  ~/suit_hud/profile.json</text>
+    <text x="976" y="25" font-family="'Fira Code', 'Consolas', monospace" font-size="11" fill="#00E5FF" text-anchor="end">● ONLINE</text>
 
-    <!-- Left Geometric Hex Emblem -->
-    <g transform="translate(135, 150)">
-      <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="#0E1233" stroke="#00F5FF" stroke-width="2" filter="url(#cardGlow)"/>
-      <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="none" stroke="#FF00AA" stroke-width="1.2" stroke-dasharray="6,4">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-      </polygon>
-      <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" fill="#170E3B" stroke="#9D4EDD" stroke-width="1.5"/>
-      <text x="0" y="10" font-family="'Segoe UI', sans-serif" font-size="30" font-weight="800" fill="#00F5FF" text-anchor="middle" filter="url(#cardGlow)">AM</text>
-      <text x="0" y="88" font-family="'Fira Code', monospace" font-size="11" letter-spacing="2" fill="#00FF9F" text-anchor="middle">● ONLINE</text>
+    <!-- Left: Stylized Spider-Man Mask Emblem -->
+    <g transform="translate(135, 156)">
+      <!-- Targeting Ring -->
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#FF1E42" stroke-width="1.4" stroke-dasharray="10,6" opacity="0.65">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="30s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="66" fill="#13081C" stroke="#00E5FF" stroke-width="1.2" opacity="0.75"/>
+
+      <!-- Mask Head Silhouette -->
+      <path d="M 0,-54 C 34,-54 46,-26 44,6 C 42,32 24,54 0,58 C -24,54 -42,32 -44,6 C -46,-26 -34,-54 0,-54 Z" fill="#C9182B" stroke="#0B091A" stroke-width="2.5"/>
+
+      <!-- Subtle Mask Webbing -->
+      <g stroke="#0A0610" stroke-width="1.2" opacity="0.65" fill="none">
+        <line x1="0" y1="-54" x2="0" y2="58"/>
+        <line x1="0" y1="4" x2="-38" y2="-28"/>
+        <line x1="0" y1="4" x2="38" y2="-28"/>
+        <line x1="0" y1="4" x2="-44" y2="6"/>
+        <line x1="0" y1="4" x2="44" y2="6"/>
+        <line x1="0" y1="4" x2="-30" y2="42"/>
+        <line x1="0" y1="4" x2="30" y2="42"/>
+        <path d="M -22,-32 Q 0,-22 22,-32"/>
+        <path d="M -32,32 Q 0,24 32,32"/>
+      </g>
+
+      <!-- Iconic Glowing Expressive Eyes -->
+      <path d="M -7,0 C -18,-18 -36,-22 -36,-6 C -36,12 -20,24 -7,14 Z" fill="#FFFFFF" stroke="#090912" stroke-width="3.2" filter="url(#lensGlow)"/>
+      <path d="M 7,0 C 18,-18 36,-22 36,-6 C 36,12 20,24 7,14 Z" fill="#FFFFFF" stroke="#090912" stroke-width="3.2" filter="url(#lensGlow)"/>
     </g>
 
     <!-- Vertical Divider -->
-    <line x1="255" y1="62" x2="255" y2="236" stroke="#9D4EDD" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+    <line x1="255" y1="62" x2="255" y2="246" stroke="url(#hudBorder)" stroke-width="1" stroke-dasharray="4,4" opacity="0.55"/>
 
-    <!-- Terminal Output Rows -->
+    <!-- Right: Profile Specification Readout -->
     <g font-family="'Fira Code', 'Consolas', monospace" font-size="14">
-      <text x="285" y="72" fill="#00FF9F">$ whoami <tspan fill="#5B6799">// profile_spec.json</tspan></text>
+      <text x="285" y="76" fill="#00E5FF" font-weight="600">$ cat /profile/identity.txt</text>
 
-      <text x="285" y="106" fill="#00F5FF" font-weight="600">role</text>
-      <text x="415" y="106" fill="#8C97C9">:</text>
-      <text x="435" y="106" fill="#F0F4FF">AI/ML Engineer · Full-Stack AI · QA/API Testing</text>
+      <text x="285" y="110" fill="#FF4D6D" font-weight="700">role</text>
+      <text x="415" y="110" fill="#7D8AB8">:</text>
+      <text x="435" y="110" fill="#F4F7FF">AI/ML Engineer · Full-Stack AI · QA/API Testing</text>
 
-      <text x="285" y="132" fill="#FF00AA" font-weight="600">education</text>
-      <text x="415" y="132" fill="#8C97C9">:</text>
-      <text x="435" y="132" fill="#F0F4FF">B.Tech CSE · Lovely Professional University (Batch 2026)</text>
+      <text x="285" y="138" fill="#00E5FF" font-weight="700">education</text>
+      <text x="415" y="138" fill="#7D8AB8">:</text>
+      <text x="435" y="138" fill="#F4F7FF">B.Tech CSE · Lovely Professional University ('26)</text>
 
-      <text x="285" y="158" fill="#00F5FF" font-weight="600">focus</text>
-      <text x="415" y="158" fill="#8C97C9">:</text>
-      <text x="435" y="158" fill="#F0F4FF">Local LLMs (Ollama), RAG, FastAPI, Next.js, Analytics</text>
+      <text x="285" y="166" fill="#FF4D6D" font-weight="700">arsenal</text>
+      <text x="415" y="166" fill="#7D8AB8">:</text>
+      <text x="435" y="166" fill="#F4F7FF">Local LLMs (Ollama), RAG, FastAPI, Next.js, Data</text>
 
-      <text x="285" y="184" fill="#FF00AA" font-weight="600">portfolio</text>
-      <text x="415" y="184" fill="#8C97C9">:</text>
-      <text x="435" y="184" fill="#00FF9F">anmol-madhav-portfolio.vercel.app</text>
+      <text x="285" y="194" fill="#00E5FF" font-weight="700">location</text>
+      <text x="415" y="194" fill="#7D8AB8">:</text>
+      <text x="435" y="194" fill="#F4F7FF">India  (Hybrid / Remote)</text>
 
-      <text x="285" y="210" fill="#00F5FF" font-weight="600">location</text>
-      <text x="415" y="210" fill="#8C97C9">:</text>
-      <text x="435" y="210" fill="#F0F4FF">India  (Hybrid / Remote)</text>
+      <text x="285" y="222" fill="#FF4D6D" font-weight="700">status</text>
+      <text x="415" y="222" fill="#7D8AB8">:</text>
+      <text x="435" y="222" fill="#FFFFFF">Open to work · Building smart systems daily</text>
 
-      <text x="285" y="238" fill="#9D4EDD">▶ <tspan fill="#E2E8FF">building intelligent, low-latency systems with open-source AI</tspan><tspan fill="#00F5FF">_</tspan></text>
-    </g>
-
-    <!-- Bottom Neon Color Swatch Bar -->
-    <g transform="translate(835, 224)">
-      <rect x="0" y="0" width="22" height="10" rx="3" fill="#00F5FF"/>
-      <rect x="28" y="0" width="22" height="10" rx="3" fill="#9D4EDD"/>
-      <rect x="56" y="0" width="22" height="10" rx="3" fill="#FF00AA"/>
-      <rect x="84" y="0" width="22" height="10" rx="3" fill="#00FF9F"/>
-      <rect x="112" y="0" width="22" height="10" rx="3" fill="#FFFFFF"/>
+      <text x="285" y="248" fill="#00E5FF" font-size="12" opacity="0.88">▶ spider-sense: <tspan fill="#FF4D6D">detecting clean architecture &amp; hard problems_</tspan></text>
     </g>
   </g>
 
-  <rect x="2" y="2" width="996" height="261" rx="16" fill="none" stroke="url(#cardBorder)" stroke-width="1.8" opacity="0.8"/>
+  <rect x="2" y="2" width="996" height="268" rx="16" fill="none" stroke="url(#hudBorder)" stroke-width="1.8"/>
 </svg>
