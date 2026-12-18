@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" width="100%" height="510">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060717"/>
+      <stop offset="50%" stop-color="#0E0926"/>
+      <stop offset="100%" stop-color="#06091E"/>
+    </linearGradient>
+    <linearGradient id="cardSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141336" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B0B20" stop-opacity="0.96"/>
+    </linearGradient>
+    <pattern id="pGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00F5FF" stroke-width="0.4" stroke-opacity="0.08"/>
+    </pattern>
+    <filter id="pGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="pClip">
+      <rect x="2" y="2" width="996" height="506" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pClip)">
+    <rect width="1000" height="510" fill="url(#pBg)"/>
+    <rect width="1000" height="510" fill="url(#pGrid)"/>
+
+    <!-- Row 1 Left: SANDWICH -->
+    <g transform="translate(24, 22)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#00F5FF" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#00F5FF" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">SANDWICH</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="end">FULL-STACK</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Accounting &amp; financial workflow platform built with FastAPI &amp; Next.js.</text>
+      <rect x="22" y="72" width="66" height="20" rx="5" fill="#0B1633" stroke="#00FF9F" stroke-width="0.9"/>
+      <text x="55" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="middle">FastAPI</text>
+      <rect x="96" y="72" width="66" height="20" rx="5" fill="#0B1633" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="129" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Next.js</text>
+      <rect x="170" y="72" width="84" height="20" rx="5" fill="#0B1633" stroke="#9D4EDD" stroke-width="0.9"/>
+      <text x="212" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="middle">PostgreSQL</text>
+    </g>
+
+    <!-- Row 1 Right: MentorOS & UniHelp -->
+    <g transform="translate(512, 22)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#FF00AA" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#FF00AA" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">MentorOS &amp; UniHelp</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#FF00AA" text-anchor="end">RAG / AI</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">University policy &amp; mentorship chatbots using local LLMs &amp; embeddings.</text>
+      <rect x="22" y="72" width="48" height="20" rx="5" fill="#1F0D2E" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="46" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">RAG</text>
+      <rect x="78" y="72" width="62" height="20" rx="5" fill="#1F0D2E" stroke="#00FF9F" stroke-width="0.9"/>
+      <text x="109" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="middle">Ollama</text>
+      <rect x="148" y="72" width="62" height="20" rx="5" fill="#1F0D2E" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="179" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Python</text>
+    </g>
+
+    <!-- Row 2 Left: AutoStream Agent -->
+    <g transform="translate(24, 142)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#9D4EDD" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#9D4EDD" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">AutoStream Agent</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="end">AGENTIC AI</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Social-to-Lead autonomous agent workflow orchestrated with LangGraph.</text>
+      <rect x="22" y="72" width="80" height="20" rx="5" fill="#170E35" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="62" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">LangGraph</text>
+      <rect x="110" y="72" width="76" height="20" rx="5" fill="#170E35" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="148" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Streamlit</text>
+      <rect x="194" y="72" width="66" height="20" rx="5" fill="#170E35" stroke="#9D4EDD" stroke-width="0.9"/>
+      <text x="227" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="middle">Agents</text>
+    </g>
+
+    <!-- Row 2 Right: Developer Portfolio -->
+    <g transform="translate(512, 142)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#00FF9F" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#00FF9F" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Developer Portfolio</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="end">FRONTEND</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Animated personal portfolio built with React, Tailwind CSS &amp; Vercel.</text>
+      <rect x="22" y="72" width="58" height="20" rx="5" fill="#081E24" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="51" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">React</text>
+      <rect x="88" y="72" width="72" height="20" rx="5" fill="#081E24" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="124" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">Tailwind</text>
+      <rect x="168" y="72" width="60" height="20" rx="5" fill="#081E24" stroke="#00FF9F" stroke-width="0.9"/>
+      <text x="198" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="middle">Vercel</text>
+    </g>
+
+    <!-- Row 3 Left: AirNote -->
+    <g transform="translate(24, 262)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#00FF9F" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#00FF9F" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">AirNote</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="end">ANDROID</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Clean, modern Android note-taking app engineered with Jetpack Compose.</text>
+      <rect x="22" y="72" width="68" height="20" rx="5" fill="#081E24" stroke="#00FF9F" stroke-width="0.9"/>
+      <text x="56" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="middle">Android</text>
+      <rect x="98" y="72" width="118" height="20" rx="5" fill="#081E24" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="157" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Jetpack Compose</text>
+    </g>
+
+    <!-- Row 3 Right: EV Data Analysis -->
+    <g transform="translate(512, 262)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#00F5FF" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#00F5FF" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">EV Data Analysis &amp; ML</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="end">ANALYTICS</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">End-to-end EDA on EV adoption trends with Power BI visual dashboards.</text>
+      <rect x="22" y="72" width="62" height="20" rx="5" fill="#0B1633" stroke="#9D4EDD" stroke-width="0.9"/>
+      <text x="53" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="middle">Python</text>
+      <rect x="92" y="72" width="62" height="20" rx="5" fill="#0B1633" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="123" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Pandas</text>
+      <rect x="162" y="72" width="74" height="20" rx="5" fill="#0B1633" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="199" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">Power BI</text>
+    </g>
+
+    <!-- Row 4 Left: POGO -->
+    <g transform="translate(24, 382)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#FF00AA" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#FF00AA" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">POGO — Mini Jarvis AI</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#FF00AA" text-anchor="end">AUTOMATION</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Voice-controlled desktop assistant for search, reminders &amp; OS tasks.</text>
+      <rect x="22" y="72" width="62" height="20" rx="5" fill="#1F0D2E" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="53" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Python</text>
+      <rect x="92" y="72" width="78" height="20" rx="5" fill="#1F0D2E" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="131" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">Speech AI</text>
+      <rect x="178" y="72" width="84" height="20" rx="5" fill="#1F0D2E" stroke="#00FF9F" stroke-width="0.9"/>
+      <text x="220" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00FF9F" text-anchor="middle">Automation</text>
+    </g>
+
+    <!-- Row 4 Right: ParkEase -->
+    <g transform="translate(512, 382)">
+      <rect width="464" height="106" rx="12" fill="url(#cardSurface)" stroke="#9D4EDD" stroke-width="1.3" stroke-opacity="0.75"/>
+      <rect x="0" y="18" width="4" height="70" rx="2" fill="#9D4EDD" filter="url(#pGlow)"/>
+      <text x="22" y="34" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">ParkEase</text>
+      <text x="442" y="32" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="end">MOBILE</text>
+      <text x="22" y="57" font-family="'Segoe UI', sans-serif" font-size="12" fill="#B8C4F0">Real-time parking slot tracking &amp; booking with Firebase &amp; Google Maps.</text>
+      <rect x="22" y="72" width="52" height="20" rx="5" fill="#170E35" stroke="#9D4EDD" stroke-width="0.9"/>
+      <text x="48" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#C77DFF" text-anchor="middle">Java</text>
+      <rect x="82" y="72" width="74" height="20" rx="5" fill="#170E35" stroke="#FF00AA" stroke-width="0.9"/>
+      <text x="119" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#FF79C6" text-anchor="middle">Firebase</text>
+      <rect x="164" y="72" width="58" height="20" rx="5" fill="#170E35" stroke="#00F5FF" stroke-width="0.9"/>
+      <text x="193" y="86" font-family="'Fira Code', monospace" font-size="10" fill="#00F5FF" text-anchor="middle">Maps</text>
+    </g>
+  </g>
+</svg>

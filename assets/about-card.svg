@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="100%" height="265">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D24"/>
+      <stop offset="60%" stop-color="#110B2B"/>
+      <stop offset="100%" stop-color="#0A0E22"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#FF00AA"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#FF00AA"/>
+    </linearGradient>
+    <pattern id="diagPattern" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="16" stroke="#9D4EDD" stroke-width="0.6" stroke-opacity="0.1"/>
+    </pattern>
+    <filter id="cardGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="termClip">
+      <rect x="2" y="2" width="996" height="261" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1000" height="265" fill="url(#cardBg)"/>
+    <rect width="1000" height="265" fill="url(#diagPattern)"/>
+
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="1000" height="38" fill="#070817" opacity="0.92"/>
+    <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#barGrad)" stroke-width="1.2" opacity="0.65"/>
+    <circle cx="24" cy="19" r="6" fill="#FF00AA"/>
+    <circle cx="44" cy="19" r="6" fill="#00F5FF"/>
+    <circle cx="64" cy="19" r="6" fill="#00FF9F"/>
+    <text x="500" y="23" font-family="'Fira Code', 'Consolas', monospace" font-size="12" fill="#9DA7D8" text-anchor="middle">anmol@cyberdeck — ~/profile/neofetch.sh</text>
+
+    <!-- Left Geometric Hex Emblem -->
+    <g transform="translate(135, 150)">
+      <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="#0E1233" stroke="#00F5FF" stroke-width="2" filter="url(#cardGlow)"/>
+      <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="none" stroke="#FF00AA" stroke-width="1.2" stroke-dasharray="6,4">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" fill="#170E3B" stroke="#9D4EDD" stroke-width="1.5"/>
+      <text x="0" y="10" font-family="'Segoe UI', sans-serif" font-size="30" font-weight="800" fill="#00F5FF" text-anchor="middle" filter="url(#cardGlow)">AM</text>
+      <text x="0" y="88" font-family="'Fira Code', monospace" font-size="11" letter-spacing="2" fill="#00FF9F" text-anchor="middle">● ONLINE</text>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="255" y1="62" x2="255" y2="236" stroke="#9D4EDD" stroke-width="1" stroke-dasharray="4,4" opacity="0.5"/>
+
+    <!-- Terminal Output Rows -->
+    <g font-family="'Fira Code', 'Consolas', monospace" font-size="14">
+      <text x="285" y="72" fill="#00FF9F">$ whoami <tspan fill="#5B6799">// profile_spec.json</tspan></text>
+
+      <text x="285" y="106" fill="#00F5FF" font-weight="600">role</text>
+      <text x="415" y="106" fill="#8C97C9">:</text>
+      <text x="435" y="106" fill="#F0F4FF">AI/ML Engineer · Full-Stack AI · QA/API Testing</text>
+
+      <text x="285" y="132" fill="#FF00AA" font-weight="600">education</text>
+      <text x="415" y="132" fill="#8C97C9">:</text>
+      <text x="435" y="132" fill="#F0F4FF">B.Tech CSE · Lovely Professional University (Batch 2026)</text>
+
+      <text x="285" y="158" fill="#00F5FF" font-weight="600">focus</text>
+      <text x="415" y="158" fill="#8C97C9">:</text>
+      <text x="435" y="158" fill="#F0F4FF">Local LLMs (Ollama), RAG, FastAPI, Next.js, Analytics</text>
+
+      <text x="285" y="184" fill="#FF00AA" font-weight="600">portfolio</text>
+      <text x="415" y="184" fill="#8C97C9">:</text>
+      <text x="435" y="184" fill="#00FF9F">anmol-madhav-portfolio.vercel.app</text>
+
+      <text x="285" y="210" fill="#00F5FF" font-weight="600">location</text>
+      <text x="415" y="210" fill="#8C97C9">:</text>
+      <text x="435" y="210" fill="#F0F4FF">India  (Hybrid / Remote)</text>
+
+      <text x="285" y="238" fill="#9D4EDD">▶ <tspan fill="#E2E8FF">building intelligent, low-latency systems with open-source AI</tspan><tspan fill="#00F5FF">_</tspan></text>
+    </g>
+
+    <!-- Bottom Neon Color Swatch Bar -->
+    <g transform="translate(835, 224)">
+      <rect x="0" y="0" width="22" height="10" rx="3" fill="#00F5FF"/>
+      <rect x="28" y="0" width="22" height="10" rx="3" fill="#9D4EDD"/>
+      <rect x="56" y="0" width="22" height="10" rx="3" fill="#FF00AA"/>
+      <rect x="84" y="0" width="22" height="10" rx="3" fill="#00FF9F"/>
+      <rect x="112" y="0" width="22" height="10" rx="3" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="996" height="261" rx="16" fill="none" stroke="url(#cardBorder)" stroke-width="1.8" opacity="0.8"/>
+</svg>
