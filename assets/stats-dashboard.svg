@@ -40,7 +40,7 @@
     <line x1="0" y1="38" x2="1000" y2="38" stroke="url(#sdBorder)" stroke-width="1.4"/>
     <circle class="led-blink" cx="24" cy="19" r="4" fill="#00FF9F"/>
     <text x="36" y="24" font-family="'Fira Code',monospace" font-size="12" font-weight="700" fill="#FF4D6D" letter-spacing="1.5">SPIDER-HUD // LIVE GITHUB TELEMETRY</text>
-    <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#00E5FF" text-anchor="end">AUTO-SYNC · 2026-12-24 03:59 UTC</text>
+    <text x="976" y="24" font-family="'Fira Code',monospace" font-size="10.5" fill="#00E5FF" text-anchor="end">AUTO-SYNC · 2026-12-24 12:55 UTC</text>
     <g transform="translate(26, 62)">
       <rect class="kpi-red" width="152" height="96" rx="12" fill="#130D24" stroke="#FF1E42" stroke-width="1.6"/>
       <text x="76" y="48" font-family="'Segoe UI',sans-serif" font-size="38" font-weight="900" fill="#FFFFFF" text-anchor="middle" filter="url(#sdGlow)">31</text>
